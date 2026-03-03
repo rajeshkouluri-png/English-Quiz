@@ -1,4 +1,5 @@
-﻿       { q: "Which of the following is a suggestion?", qen: "Identify the suggestion:", a: ["Please be quiet", "I can't come with you", "Let's try a new restaurant tonight", "Do you know the time?"], c: 2 },
+﻿const masterQuestionBank = [
+        { q: "Which of the following is a suggestion?", qen: "Identify the suggestion:", a: ["Please be quiet", "I can't come with you", "Let's try a new restaurant tonight", "Do you know the time?"], c: 2 },
         { q: "Which of the following is advice?", qen: "Identify the advice:", a: ["You should see a doctor about that cough", "Can you open the window?", "I can do it later", "Where is your bag?"], c: 0 },
         { q: "Which of the following is an order?", qen: "Identify the order:", a: ["Close the door now", "Would you mind closing the door?", "Shall we close the door?", "Could you close the door?"], c: 0 },
         { q: "Which of the following is an enquiring sentence?", qen: "Identify the enquiry:", a: ["Sit here", "Where is the nearest bus stop?", "I can ride the bus", "Let's catch the bus"], c: 1 },
@@ -28,8 +29,6 @@
         { q: "Which of the following is an order?", qen: "Identify the order:", a: ["Hand me the book", "Could you hand me the book?", "Let's hand the book over", "Do you have the book?"], c: 0 },
         { q: "Which of the following is a suggestion?", qen: "Identify the suggestion:", a: ["Shall we watch a movie tonight?", "I cannot watch a movie tonight", "Watch a movie tonight!", "Do you watch movies?"], c: 0 },
         { q: "Which of the following is an order?", qen: "Identify the order:", a: ["Let's submit the assignment", "Could you submit your assignment?", "Submit your assignment by tomorrow", "Do you submit the assignment?"], c: 2 }
-    ];
-    const db = [
         { q: "Who is the president of the country", qen: "Choose the correct punctuation:", a: ["question mark (?)", "exclamation mark (!)", "hyphen (-)", "fullstop (.)"], c: 0 },
         { q: "What time does the train leave", qen: "Choose the correct punctuation:", a: ["question mark (?)", "exclamation mark (!)", "hyphen (-)", "fullstop (.)"], c: 0 },
         { q: "Happy birthday to you", qen: "Choose the correct punctuation:", a: ["question mark (?)", "exclamation mark (!)", "hyphen (-)", "fullstop (.)"], c: 1 },
@@ -60,8 +59,6 @@
         { q: "She studies at the university", qen: "Choose the correct punctuation:", a: ["question mark (?)", "exclamation mark (!)", "hyphen (-)", "fullstop (.)"], c: 3 },
         { q: "What are you planning for the weekend", qen: "Choose the correct punctuation:", a: ["question mark (?)", "exclamation mark (!)", "hyphen (-)", "fullstop (.)"], c: 0 },
         { q: "Incredible journey you have had", qen: "Choose the correct punctuation:", a: ["question mark (?)", "exclamation mark (!)", "hyphen (-)", "fullstop (.)"], c: 1 }
-    ];
-    const db = [
         { q: "Choose the correct order:", qen: "Select the grammatically correct phrase:", a: ["two hot long black iron bars", "two long hot iron bars black", "long hot black two iron bars", "hot two black long iron bars"], c: 0 },
         { q: "Choose the correct order:", qen: "Select the grammatically correct phrase:", a: ["ripe three yellow big fruits", "big three yellow ripe fruits", "three ripe big yellow fruits", "three fruits big ripe yellow"], c: 2 },
         { q: "Choose the correct order:", qen: "Select the grammatically correct phrase:", a: ["fine some red small birds", "some fine small red birds", "fine small some birds red", "red fine some birds small"], c: 1 },
@@ -92,8 +89,6 @@
         { q: "Choose the correct order:", qen: "Select the grammatically correct phrase:", a: ["a few tasty small yellow fruits", "tasty a few yellow small fruits", "yellow tasty a few small fruits", "small fruits a few tasty yellow"], c: 0 },
         { q: "Choose the correct order:", qen: "Select the grammatically correct phrase:", a: ["bright little many brown creatures", "many bright little brown creatures", "little brown bright many creatures", "brown many little bright creatures"], c: 1 },
         { q: "Choose the correct order:", qen: "Select the grammatically correct phrase:", a: ["nice red big some flowers", "big nice some red flowers", "some nice big red flowers", "red big nice some flowers"], c: 2 }
-    ];
-    const db = [
         { q: "My friend and his wife ________ very social.", qen: "Choose the correct verb:", a: ["is", "are", "has", "does"], c: 1 },
         { q: "Swimming ________ a good exercise.", qen: "Choose the correct verb:", a: ["are", "has", "was", "is"], c: 3 },
         { q: "They ________ helping the poor.", qen: "Choose the correct verb:", a: ["is", "has", "are", "have"], c: 2 },
@@ -124,8 +119,6 @@
         { q: "She ________ feeling very happy now.", qen: "Choose the correct verb:", a: ["was", "are", "is", "does"], c: 2 },
         { q: "________ you like mangoes?", qen: "Choose the correct verb:", a: ["do", "are", "does", "did"], c: 0 },
         { q: "He ________ no choice but to accept his order.", qen: "Choose the correct verb:", a: ["have", "has", "did", "do"], c: 1 }
-    ];
-    const db = [
         { q: "He paints pictures ________.", qen: "Choose the correct adverb:", a: ["beautifully", "always", "nicely", "often"], c: 0 },
         { q: "She walks ________ because she is in a hurry.", qen: "Choose the correct adverb:", a: ["slowly", "quickly", "never", "sometimes"], c: 1 },
         { q: "He ________ visits our house when he has some work with me.", qen: "Choose the correct adverb:", a: ["never", "often", "sometimes", "always"], c: 2 },
@@ -156,8 +149,6 @@
         { q: "Their father distributed his property to his sons ________.", qen: "Choose the correct adverb:", a: ["well", "similarly", "equally", "nicely"], c: 2 },
         { q: "You must ________ face the difficulties.", qen: "Choose the correct adverb:", a: ["boldly", "usually", "often", "well"], c: 0 },
         { q: "Children are playing ________.", qen: "Choose the correct adverb:", a: ["often", "usually", "merrily", "slowly"], c: 2 }
-    ];
-    const db = [
         { q: "She is intelligent ________ hardworking.", qen: "Choose the correct linker:", a: ["but", "so", "and", "or"], c: 2 },
         { q: "I did not go to school ________ I was sick.", qen: "Choose the correct linker:", a: ["so", "because", "but", "and"], c: 1 },
         { q: "He is very weak ________ he was unable to walk.", qen: "Choose the correct linker:", a: ["and", "also", "but", "so"], c: 3 },
@@ -188,8 +179,6 @@
         { q: "Nothing is impossible ________ you have strong faith.", qen: "Choose the correct linker:", a: ["if", "that", "and", "but"], c: 0 },
         { q: "My friend told me everything ________ had happened yesterday.", qen: "Choose the correct linker:", a: ["so that", "that", "but", "and"], c: 1 },
         { q: "You must have strong will ________ you may get success.", qen: "Choose the correct linker:", a: ["so", "and", "so that", "after that"], c: 2 }
-    ];
-    const db = [
         { q: "She ________ to her grandparents' house next week.", qen: "Choose the correct verb form:", a: ["go", "went", "will go", "goes"], c: 2 },
         { q: "As soon as the bus had arrived, he ________ into it.", qen: "Choose the correct verb form:", a: ["will get", "got", "gets", "get"], c: 1 },
         { q: "They ________ the temple everyday.", qen: "Choose the correct verb form:", a: ["visit", "visited", "visits", "will visit"], c: 0 },
@@ -220,8 +209,6 @@
         { q: "Fortune ________ those who work hard.", qen: "Choose the correct verb form:", a: ["favour", "will favour", "favours", "favoured"], c: 2 },
         { q: "Atlast, my sister ________ her lost pen.", qen: "Choose the correct verb form:", a: ["find", "found", "finds", "will find"], c: 1 },
         { q: "Today I am busy, so I ________ you tomorrow.", qen: "Choose the correct verb form:", a: ["will teach", "teach", "teaches", "taught"], c: 0 }
-    ];
-   const db = [
         { q: "I ________ do this sum easily.", qen: "Select the correct modal:", a: ["can", "could", "can't", "couldn't"], c: 0 },
         { q: "She ________ dance well.", qen: "Select the correct modal:", a: ["can't", "couldn't", "can", "could"], c: 2 },
         { q: "He ________ run faster when he was young.", qen: "Select the correct modal:", a: ["can", "could", "can't", "couldn't"], c: 1 },
@@ -252,8 +239,6 @@
         { q: "He ________ carry a bag of rice easily in his youth.", qen: "Select the correct modal:", a: ["can", "can't", "could", "couldn't"], c: 2 },
         { q: "He ________ eat more than a half-a-dozen bananas during the last competition.", qen: "Select the correct modal:", a: ["could", "couldn't", "can", "can't"], c: 0 },
         { q: "The merchant wanted to sell all the articles before the end of the month but he ________.", qen: "Select the correct modal:", a: ["can", "can't", "couldn't", "could"], c: 2 }
-    ];
-    const db = [
         { q: "The aeroplane is flying ________ the clouds.", qen: "Select the correct preposition:", a: ["across", "above", "along", "beside"], c: 1 },
         { q: "The boy is swimming ________ the river.", qen: "Select the correct preposition:", a: ["on", "away", "across", "around"], c: 2 },
         { q: "The swimmer jumped ________ the river.", qen: "Select the correct preposition:", a: ["into", "in", "inside", "outside"], c: 0 },
@@ -284,8 +269,6 @@
         { q: "The fish are swimming ________ the surface of water.", qen: "Select the correct preposition:", a: ["at", "below", "near", "by"], c: 1 },
         { q: "While going ________ his house, he met his friend on the way.", qen: "Select the correct preposition:", a: ["along", "across", "towards", "before"], c: 2 },
         { q: "They sat ________ the place where they sat before.", qen: "Select the correct preposition:", a: ["at", "in", "on", "beside"], c: 0 }
-    ];
-    const db = [
         { q: "________ is your name?", qen: "Choose the correct question word:", a: ["Who", "What", "When", "Where"], c: 1 },
         { q: "________ came to your house yesterday?", qen: "Choose the correct question word:", a: ["Why", "What", "Who", "When"], c: 2 },
         { q: "________ do you go to school?", qen: "Choose the correct question word:", a: ["Which", "What", "Where", "How"], c: 3 },
@@ -316,8 +299,6 @@
         { q: "________ are you taking me?", qen: "Choose the correct question word:", a: ["Where", "Who", "Why", "Which"], c: 0 },
         { q: "________ are you doubting me?", qen: "Choose the correct question word:", a: ["Why", "What", "Who", "Where"], c: 0 },
         { q: "________ don't you consult a doctor?", qen: "Choose the correct question word:", a: ["Why", "What", "When", "How"], c: 0 }
-    ];
-    const db = [
         { q: "I ________ like sweets.", qen: "Choose the correct negative form:", a: ["do not", "did not", "does not", "am not"], c: 0 },
         { q: "He ________ go to movies.", qen: "Choose the correct negative form:", a: ["do not", "does not", "did not", "was not"], c: 1 },
         { q: "They ________ come to the office yesterday.", qen: "Choose the correct negative form:", a: ["do not", "does not", "did not", "are not"], c: 2 },
@@ -348,8 +329,6 @@
         { q: "You ________ understand my point.", qen: "Choose the correct negative form:", a: ["do not", "did not", "does not", "are not"], c: 0 },
         { q: "They ________ accept my offer.", qen: "Choose the correct negative form:", a: ["does not", "did not", "do not", "are not"], c: 1 },
         { q: "You ________ tell me the secret.", qen: "Choose the correct negative form:", a: ["do not", "does not", "did not", "are not"], c: 2 }
-    ];
-    const db = [
         { q: "He ________ at 10 p.m.", qen: "Choose the correct verb form:", a: ["is sleeping", "sleeps", "was slept", "am sleeping"], c: 1 },
         { q: "Children ________ in the ground.", qen: "Choose the correct verb form:", a: ["are playing", "is playing", "plays", "being played"], c: 0 },
         { q: "My grandmother ________ stories every night.", qen: "Choose the correct verb form:", a: ["tell", "told", "are telling", "tells"], c: 3 },
@@ -380,8 +359,6 @@
         { q: "We ________ happiness in doing service.", qen: "Choose the correct verb form:", a: ["finds", "are finding", "find", "found"], c: 2 },
         { q: "Practice ________ a person perfect.", qen: "Choose the correct verb form:", a: ["makes", "made", "making", "is made"], c: 0 },
         { q: "Hard work ________ us to success.", qen: "Choose the correct verb form:", a: ["lead", "led", "leads", "is leading"], c: 2 }
-    ];
-    const db = [
         { q: "Many flowers tied together is a ________.", qen: "Choose the correct collective noun:", a: ["group", "bunch", "herd", "band"], c: 1 },
         { q: "A group of ships is a ________.", qen: "Choose the correct collective noun:", a: ["herd", "group", "fleet", "flock"], c: 2 },
         { q: "A group of soldiers is an ________.", qen: "Choose the correct collective noun:", a: ["band", "army", "navy", "group"], c: 1 },
@@ -412,8 +389,6 @@
         { q: "A group of girls is a ________.", qen: "Choose the correct collective noun:", a: ["band", "bevy", "crowd", "gang"], c: 1 },
         { q: "A group of chicken is a ________.", qen: "Choose the correct collective noun:", a: ["bunch", "heap", "brood", "band"], c: 2 },
         { q: "A group of steps is a ________.", qen: "Choose the correct collective noun:", a: ["flight", "series", "heap", "bunch"], c: 0 }
-    ];
-   const db = [
         { q: "Don't go ________.", qen: "Choose the correct indefinite pronoun:", a: ["nowhere", "anywhere", "somewhere", "everywhere"], c: 1 },
         { q: "________ will help you if you behave like this.", qen: "Choose the correct indefinite pronoun:", a: ["everyone", "someone", "no one", "anyone"], c: 2 },
         { q: "Why don't you do ________ for your livelihood.", qen: "Choose the correct indefinite pronoun:", a: ["anything", "something", "nothing", "everything"], c: 1 },
@@ -444,8 +419,6 @@
         { q: "Let us go to the market and buy ________ to prepare curry.", qen: "Choose the correct indefinite pronoun:", a: ["something", "anything", "everything", "nothing"], c: 0 },
         { q: "You lose ________ if you try.", qen: "Choose the correct indefinite pronoun:", a: ["something", "nothing", "anything", "everything"], c: 1 },
         { q: "________ broke the window glass.", qen: "Choose the correct indefinite pronoun:", a: ["everybody", "anybody", "someone", "none"], c: 2 }
-    ];
-   const db = [
         { q: "Identify the homophones:", qen: "Choose the pair that sounds the same:", a: ["hear - here", "peer - spare", "sky - why", "lie - bye"], c: 0 },
         { q: "Identify the homophones:", qen: "Choose the pair that sounds the same:", a: ["thread - bread", "bred - bread", "fire - fair", "may - day"], c: 1 },
         { q: "Identify the homophones:", qen: "Choose the pair that sounds the same:", a: ["leak - week", "reach - peach", "weak - week", "drink - sink"], c: 2 },
@@ -476,8 +449,6 @@
         { q: "Identify the homophones:", qen: "Choose the pair that sounds the same:", a: ["steal - steel", "black - lack", "good - hood", "fish - dish"], c: 0 },
         { q: "Identify the homophones:", qen: "Choose the pair that sounds the same:", a: ["principal - principle", "day - way", "star - car", "pen - hen"], c: 0 },
         { q: "Identify the homophones:", qen: "Choose the pair that sounds the same:", a: ["stationary - stationery", "bell - well", "cook - book", "land - sand"], c: 0 }
-    ];
-   const db = [
         { q: "She could not sleep after d_w_.", qen: "Fill in the missing letters:", a: ["e, a", "a, n", "a, e", "e, n"], c: 1 },
         { q: "The glass is broken into p_ec_s.", qen: "Fill in the missing letters:", a: ["i, e", "e, i", "e, a", "i, a"], c: 0 },
         { q: "He stood at the en_r_nce.", qen: "Fill in the missing letters:", a: ["b, e", "t, e", "t, a", "a, t"], c: 2 },
@@ -508,8 +479,6 @@
         { q: "We are the c_t_z_ns of India.", qen: "Fill in the missing letters:", a: ["i, i, i", "i, e, i", "i, i, e", "e, i, i"], c: 2 },
         { q: "There are many r_l_g_o_s in our country.", qen: "Fill in the missing letters:", a: ["e, i, i, n", "n, i, e, i", "i, n, i, e", "n, i, i, e"], c: 0 },
         { q: "Our teachers t_ug_t us well.", qen: "Fill in the missing letters:", a: ["e, a", "a, h", "h, u", "e, h"], c: 1 }
-    ];
-    const db = [
         { q: "The weather is pleas<span>____</span> today.", qen: "Fill the gap with the correct suffix:", a: ["-ent", "-ant", "-int", "-iant"], c: 1 },
         { q: "He paints beauti<span>____</span> pictures.", qen: "Fill the gap with the correct suffix:", a: ["-full", "-fully", "-ful", "-ness"], c: 2 },
         { q: "Krishna is our neigh<span>____</span>.", qen: "Fill the gap with the correct suffix:", a: ["-bour", "-ber", "-bar", "-bor"], c: 0 },
@@ -540,8 +509,6 @@
         { q: "This is a diamond neckl<span>____</span>.", qen: "Fill the gap with the correct suffix:", a: ["-ece", "-ess", "-es", "-ace"], c: 3 },
         { q: "He bought a suit<span>____</span> dress for her birthday.", qen: "Fill the gap with the correct suffix:", a: ["-eble", "-able", "-ble", "-bel"], c: 1 },
         { q: "She is not an ordi<span>____</span> woman.", qen: "Fill the gap with the correct suffix:", a: ["-nery", "-niry", "-nary", "-nory"], c: 2 }
-    ];
-   const db = [
         { q: "We cannot walk on <u>uneven</u> surface.", qen: "Choose the opposite of the underlined word:", a: ["straight", "long", "even", "rocky"], c: 2 },
         { q: "Don't go through that <u>narrow</u> path.", qen: "Choose the opposite of the underlined word:", a: ["wide", "short", "long", "equal"], c: 0 },
         { q: "I <u>like</u> him very much.", qen: "Choose the opposite of the underlined word:", a: ["love", "dislike", "same", "arouse"], c: 1 },
@@ -572,8 +539,6 @@
         { q: "He was not <u>satisfied</u> with the meals.", qen: "Choose the opposite of the underlined word:", a: ["happy", "dissatisfied", "unhappy", "joyful"], c: 1 },
         { q: "He appears to be <u>old</u>.", qen: "Choose the opposite of the underlined word:", a: ["aged", "small", "young", "child"], c: 2 },
         { q: "This is the <u>first</u> time to visit this place.", qen: "Choose the opposite of the underlined word:", a: ["end", "last", "least", "lost"], c: 1 }
-    ];
-    const db = [
         { q: "He tried to <u>console</u> her but could not.", qen: "Choose the meaning of the underlined word:", a: ["make her laugh", "comfort her", "make her happy", "make her unhappy"], aen: [], c: 1 },
         { q: "She was <u>astonished</u> at the sight of the Taj.", qen: "Choose the meaning of the underlined word:", a: ["surprised", "worried", "happy", "sad"], aen: [], c: 0 },
         { q: "He <u>insisted</u> on my presence at the function.", qen: "Choose the meaning of the underlined word:", a: ["convinced", "agreed", "persisted", "aroused"], aen: [], c: 2 },
